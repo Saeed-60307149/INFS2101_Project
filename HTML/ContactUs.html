@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar Sports | Contact Us</title>
+    <link rel="stylesheet" href="../CSS/ContactUs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div id="logo">
+            <img src="../IMAGES/Logo.jpg" alt="Logo">
+        </div>
+
+        <div>
+            <h1>Dar Sports</h1>
+        </div>
+
+        <div class="icons">
+            <a href="#"><i class="fa fa-user"></i></a>
+            <a href="#"><i class="fa fa-search"></i></a>
+            <a href="#"><i class="fa fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="../HTML/Home.html">Home</a></li>
+            <li><a href="../HTML/Product.html">Products</a></li>
+            <li><a href="../HTML/ContactUs.html">Contact Us</a></li>
+            <li><a href="../HTML/Subscribe.html">Subscribe</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="contact-container">
+            <!-- Company Contact Details -->
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <div class="info-item">
+                    <i class="fa fa-map-marker"></i>
+                    <p>123 Sports Avenue, Doha, Qatar</p>
+                </div>
+                <div class="info-item">
+                    <i class="fa fa-phone"></i>
+                    <p>+974 1234 5678</p>
+                </div>
+                <div class="info-item">
+                    <i class="fa fa-envelope"></i>
+                    <p>info@darsports.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fa fa-clock-o"></i>
+                    <p>Opening Hours:<br>
+                    Sunday-Thursday: 9:00 AM - 10:00 PM<br>
+                    Friday-Saturday: 10:00 AM - 11:00 PM</p>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-container">
+                <h2>Our Location</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.724563130578!2d51.49031531501199!3d25.27325298385086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c534ffdce87f%3A0x44d9319f78ae4a3a!2sDoha%20Corniche!5e0!3m2!1sen!2sqa!4v1620000000000!5m2!1sen!2sqa" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contact-form" action="https://sit.udst.edu.qa/processform.php" method="post" onsubmit="handleSubmit(event)">
+            <fieldset class="fieldset">
+                <legend>Contact Us</legend>
+
+                <div class="fields">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" onblur="validateName()">
+                </div>
+
+                <div class="fields">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter a valid email" onblur="validateEmail()">
+                </div>
+
+                <div class="fields">
+                    <label>Contact Preference:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="contact-pref" value="phone"> Phone Call</label>
+                        <label><input type="radio" name="contact-pref" value="email" checked> Email</label>
+                        <label><input type="radio" name="contact-pref" value="whatsapp"> WhatsApp</label>
+                    </div>
+                </div>
+
+                <div class="fields message-field">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Enter your message" onblur="validateMessage()"></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset" onclick="resetForm()">Reset</button>
+                </div>
+            </fieldset>
+        </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sports Store. All rights reserved.</p>
+        <p>Follow us on our social media platforms:</p>
+        <div id="social-media">
+            <a href="#" class="social-icon"><i class="fa fa-instagram"></i> Instagram</a>
+            <a href="#" class="social-icon"><i class="fa fa-facebook"></i> Facebook</a>
+            <a href="#" class="social-icon"><i class="fa fa-twitter"></i> Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../JAVASCRIPT/Contact.js"></script>
+    
+</body>
+</html>

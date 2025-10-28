@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar Sports | Subscribe</title>
+    <link rel="stylesheet" href="../CSS/Subscribe.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div id="logo">
+            <img src="../IMAGES/Logo.jpg" alt="Logo">
+        </div>
+
+        <div>
+            <h1>Dar Sports</h1>
+        </div>
+        <div class="icons">
+            <a href="#"><i class="fa fa-user"></i></a>
+            <a href="#"><i class="fa fa-search"></i></a>
+            <a href="#"><i class="fa fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="../HTML/Home.html">Home</a></li>
+            <li><a href="../HTML/Product.html">Products</a></li>
+            <li><a href="../HTML/ContactUs.html">Contact Us</a></li>
+            <li><a href="../HTML/Subscribe.html">Subscribe</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form id="subscribe-form" action="https://sit.udst.edu.qa/processform.php" method="post" onsubmit="handleSubmit(event)">
+            <fieldset class="fieldset">
+                <legend>Personal Information</legend>
+    
+                <div class="fields">
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" onblur="validateName()">
+                </div>
+    
+                <div class="fields">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Choose a username" onblur="validateUsername()">
+                </div>
+    
+                <div class="fields">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="At least 6 characters" onblur="validatePassword()">
+                </div>
+    
+                <div class="fields">
+                    <label for="confirm-password">Confirm Password:</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter password" onblur="validatePassword()">
+                </div>
+    
+                <div class="fields">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter a valid email" onblur="validateEmail()">
+                </div>
+    
+                <div class="fields">
+                    <label for="confirm-email">Confirm Email Address:</label>
+                    <input type="email" id="confirm-email" name="confirm-email" placeholder="Re-enter email" onblur="validateEmail()">
+                </div>
+    
+                <div class="fields">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" onblur="validatePhone()">
+                </div>
+    
+                <div class="fields">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" onblur="validateDOB()">
+                </div>
+    
+                <div class="fields">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" placeholder="Enter your age" onblur="validateAge()">
+                </div>
+            </fieldset>
+    
+            <fieldset class="fieldset">
+                <legend>Shipping Address</legend>
+    
+                <div class="fields">
+                    <label for="building-number">Building Number:</label>
+                    <input type="text" id="building-number" name="building-number" placeholder="Enter building number">
+                </div>
+    
+                <div class="fields">
+                    <label for="street-name">Street Name:</label>
+                    <input type="text" id="street-name" name="street-name" placeholder="Enter street name">
+                </div>
+    
+                <div class="fields">
+                    <label for="city">City:</label>
+                    <select id="city" name="city">
+                        <option value="Doha" selected>Doha</option>
+                        <option value="Al Rayyan">Al Rayyan</option>
+                        <option value="Al Wakrah">Al Wakrah</option>
+                        <option value="Lusail">Lusail</option>
+                        <option value="Al Khor">Al Khor</option>
+                    </select>
+                </div>
+    
+                <div class="fields">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        Subscribe to Newsletter
+                    </label>
+                </div>
+            </fieldset>
+    
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    
+
+    
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sports Store. All rights reserved.</p>
+        <p>Follow us on our social media platforms:</p>
+        <div id="social-media">
+            <a href="#" class="social-icon"><i class="fa fa-instagram"></i> Instagram</a>
+            <a href="#" class="social-icon"><i class="fa fa-facebook"></i> Facebook</a>
+            <a href="#" class="social-icon"><i class="fa fa-twitter"></i> Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../JAVASCRIPT/Subscribe.js"></script>
+    
+</body>
+</html>

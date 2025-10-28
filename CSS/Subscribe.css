@@ -1,0 +1,206 @@
+/* General Styles */
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #999;
+    background-image: url(../IMAGES/Back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+    align-items: center;
+    background-color: #333;
+
+}
+
+#logo>img{
+    display: block;
+    width: 80%;
+    border-radius: 10px;
+}
+
+header>div>h1{
+    color: white;
+}
+
+.icons a{
+    color: white;
+}
+.icons{
+    display: flex;
+    justify-content: space-evenly;
+    padding-left: 30%;
+}
+
+
+/*Navigation*/
+
+nav>ul{
+    display: flex;
+    background-color: #333;
+    justify-content: center;
+    padding: 0.5%;
+}
+
+nav>ul>li{
+    padding-top: 0.5%;
+    padding-bottom: 0.5%;
+    padding-right: 1%;
+    padding-left: 1%;
+    list-style-type: none;
+}
+
+nav>ul>li:hover{
+    background-color: white;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li:hover a {
+    color: black;
+    transition: color 0.3s ease;
+}
+
+nav>ul>li>a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+
+
+
+/* Form Styles */
+#subscribe-form {
+    display: grid;
+    gap: 20px;
+    max-width: 900px;
+    margin: 2% auto;
+    padding: 2%;
+}
+
+.fieldset {
+    background-color: #333;
+    border-radius: 10px;
+    padding: 2%;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    border: none;
+}
+
+.fieldset>legend {
+    background-color: #555;
+    padding: 1% 3%;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.fields label {
+    font-weight: 600;
+}
+
+.fields input,
+.fields select {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    background-color: #555;
+    color: white;
+}
+
+.fields input:focus,
+.fields select:focus {
+    outline: 2px solid #777;
+}
+
+#subscribe-form button {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 150px;
+    margin: 0 auto;
+    font-size: 1em;
+}
+
+#subscribe-form button:hover {
+    background-color: #777;
+    transform: scale(1.05);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .fields {
+        grid-template-columns: 1fr;
+    }
+}
+
+.invalid {
+    border: 2px solid red !important;
+}
+
+
+
+
+
+
+
+
+
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    font-weight: 700;
+    padding: 1%;
+}
+
+#social-media {
+    margin-top: 10px;
+}
+
+#social-media a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    margin: 0 10px;
+}
+
+.social-icon {
+    padding: 5px 10px;
+    background-color: #555;
+    border-radius: 5px;
+}
+
+#social-media a:hover {
+    background-color: white;
+    color: black;
+    transition: color 0.3s ease;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
